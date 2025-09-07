@@ -1,6 +1,6 @@
 # Overview
 
-This is a minimal Node.js workspace project that integrates with OpenAI's API. The project appears to be in its initial setup phase, containing only the basic package configuration and OpenAI dependency. This serves as a foundation for building AI-powered applications or tools that leverage OpenAI's language models and other AI services.
+This is a songwriting chord progression generator application that helps musicians create chord progressions for their songs. The app uses AI-powered suggestions based on mood, genre, and music theory principles to generate musically intelligent chord progressions. It features interactive guitar fretboard and piano keyboard visualizations to help users learn how to play the generated chords.
 
 # User Preferences
 
